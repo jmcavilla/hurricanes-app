@@ -42,6 +42,7 @@
     "eslint-config-react-app": "^7.0.0",
     "ionicons": "^5.4.0",
     "moment": "^2.29.1",
+    "node-fetch": "^3.3.2",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
     "react-identification-card": "^2.0.1",
@@ -71,12 +72,12 @@
     "workbox-streams": "^5.1.4"
   },
   "scripts": {
-    "start": "serve -s build",
-    "dev": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && serve -s build",
+    "dev": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test --transformIgnorePatterns 'node_modules/(?!(@ionic/react|@ionic/react-router|@ionic/core|@stencil/core|ionicons)/)'",
     "eject": "react-scripts eject",
-    "build:android": "npm run build && npx cap sync android",
+    "build:android": "node init && npm run build && npx cap sync android",
     "android": "npm run build && npx cap sync android"
   },
   "eslintConfig": {
