@@ -13,11 +13,7 @@
 
 # misc
 .DS_Store
-.env.local
-.env.development
 .env.test.local
-.env.production
-.vscode
 .idea
 
 npm-debug.log*
@@ -26,3 +22,4 @@ yarn-error.log*
 
 # Optional eslint cache
 .eslintcache
+config.bat
